@@ -8,6 +8,12 @@ Q)2.Create ZenHubTool Account. Create a board, 3 iterations, at least 5 tasks an
 Ans. https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment1/documentation/boards.JPG)
 
 Q)3.Create Wiki page. Create a wiki page for your lab assignment through Github.
+Ans. https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment1/documentation/boards.JPG
+https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment1/documentation/burndown_chart.JPG
+https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment1/documentation/milestone1.JPG
+https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment1/documentation/milestone2.JPG
+https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment1/documentation/milestone3.JPG
 
 Q)4.Create GitHub Account. Create a repository in remote Github. Clone it to local machine.
-Ans. 
+Ans. https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment1/documentation/github_app.JPG
+https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment1/documentation/documentation_and_source.JPG
