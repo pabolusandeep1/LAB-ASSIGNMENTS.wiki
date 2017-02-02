@@ -2,19 +2,30 @@
 ## Name: SANDEEP PABOLU
 ## Class Id:63
 ## Email Id: sp4xb@mail.umkc.edu
-local storage:
+##Q1. WireFrames.
+### **Wire frame1:**
+![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment2/documentation/wireframe2.jpg)
+### **Wire frame2:**
+![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment2/documentation/wireframe1.jpg)
+##Q2. Weather and direction Images.
+### **Local storage:**
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment2/documentation/local%20storage.JPG)
-login fail:
+### **Login fail:**
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment2/documentation/login_fail.JPG)
-login page:
+### **Login page:**
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment2/documentation/login_page.JPG)
-login success:
+### **Login success:**
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment2/documentation/login_success.JPG)
-maps before execution:
+### **Maps before execution:**
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment2/documentation/maps_before_execytion.JPG)
-maps after execution:
+### **maps after execution:**
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment2/documentation/maps_execution.JPG)
-register page:
+### **Register page:**
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment2/documentation/register_page.JPG)
+##Q3. Js Lint files.
+### **JS Lint files:**
+![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment2/documentation/course_warnings.JPG)
+### **JS Lint files:**
+![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment2/documentation/function_report.JPG)
 
 
