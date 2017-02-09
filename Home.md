@@ -35,3 +35,6 @@ Ans.Mashing up of the omdb api and the alchemy api is persuied in this assignmen
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment3/documentation/normalhomepage.JPG)
 
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment3/documentation/part2_normalhomepage.JPG)
+
+### JSlint image:
+![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment3/documentation/jslint.JPG)
