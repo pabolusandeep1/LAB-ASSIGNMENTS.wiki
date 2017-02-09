@@ -2,7 +2,7 @@
 # Name: Sandeep Pabolu
 # Student ID:16230088
 # Class ID:63
-## The wire frames for this particular project is as under(screenshots are attached below):
+##Q). The wire frames for this particular project is as under(screenshots are attached below):
 ### Login page:
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment3/documentation/createlyloginpage.jpg)
 ### Home page:
@@ -10,7 +10,7 @@
 ### Result page:
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment3/documentation/result%20page.jpg)
 
-## Q).1. OAuth Login & Registration
+## Q). OAuth Login & Registration
 Create Login to your application using Social login by using any of the OAuth 2.0 Service from Social Networking Service Providers like (Facebook, Google, LinkedIn, Yahoo, Twitter, Instagram, etc.)
 
 ###Google OAuth button implemented:
@@ -20,7 +20,7 @@ Create Login to your application using Social login by using any of the OAuth 2.
 ###Login page:
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment3/documentation/loginpage.JPG)
 
-##Q).2.	Client Side Mash Up
+##Q).2 Client Side Mash Up
 Create a Mashup application using at least Two Web Services (refer to the web services from the following link). One of them should be from the list of knowledge services.
 Ans.Mashing up of the omdb api and the alchemy api is persuied in this assignment.By using the omdb api we get the details of the movies and by the usage of the alchemy api we can get the knowledge of the sentiment on the movie based on the reviews given by the public. 
 ###After logging In:
