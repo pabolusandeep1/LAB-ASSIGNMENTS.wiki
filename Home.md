@@ -18,7 +18,7 @@ Create Login to your application using Social login by using any of the OAuth 2.
 ###Window after clicking google oauth button:
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment3/documentation/google_page.JPG)
 ###Login page:
-https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment3/documentation/loginpage.JPG
+![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment3/documentation/loginpage.JPG)
 
 ##Q).2.	Client Side Mash Up
 Create a Mashup application using at least Two Web Services (refer to the web services from the following link). One of them should be from the list of knowledge services.
