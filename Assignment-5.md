@@ -11,7 +11,7 @@
 
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment5/documentation/Screenshot_20170222-125525.png)
 
-###2.Address should be populated using Location Manager.
+###2.Address should be populated using Location Manager. On clicking image option we can add our image icon through the gallary or take a picture if necessary.
 
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment5/documentation/Screenshot_20170222-125418.png)
 
