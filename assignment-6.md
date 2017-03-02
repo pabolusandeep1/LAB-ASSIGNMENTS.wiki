@@ -35,3 +35,12 @@
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment6/documentation/Screenshot_20170301-211526.png)
 
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment6/documentation/Screenshot_20170301-211607.png)
+
+###The video used for the tesing of the application is from this particular link:(Because of the large size of the file I could not upload it)
+https://www.youtube.com/watch?v=H6SsB3JYqQg
+
+##Q).2.Create an innovative application and deploy it on smart watch emulator.
+The code is good but the emulator has some errors I guess.I tried for the wear but i have got the output in an android always.
+![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment6/documentation/wear2.JPG)
+
+![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment6/documentation/wear1.JPG)
