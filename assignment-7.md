@@ -19,6 +19,8 @@
 
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment7/documentation/registerdetails.JPG)
 
+###Question 2:Home page should have a Mashup using at least Two Web Services (refer to the web services from the following link). One of them should be from the list of knowledge services and they should be different from the two services.
+
 ###Home page:
 
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment7/documentation/homepageweb.JPG)
@@ -28,6 +30,8 @@
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment7/documentation/Scanner.png)
 
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment7/documentation/Home_Page.png)
+
+###Question 4:Write at least 3 unit test cases related to your application.
 
 ###Test Cases:
 
