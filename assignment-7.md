@@ -31,7 +31,13 @@
 
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment7/documentation/Home_Page.png)
 
-###Question 4:Write at least 3 unit test cases related to your application.
+###Question 3: Wireframes for the login and the register pages
+
+![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment7/documentation/login_W.jpg)
+
+![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment7/documentation/registration_w.jpg)
+  
+###Question 4: Write at least 3 unit test cases related to your application.
 
 ###Test Cases:
 
