@@ -7,10 +7,14 @@
 ##3.Deploy your application on to Amazon instance and share the URL.
 ##Submit the screenshots of the task in	wiki page and post the link for it in README.md file in Github and push the code to Source folder in Github.
 
-##Softwares Used
+##Softwares Used:
+
 ###Eclipse IDE is used fro server side programming
+
 ###Apache Tomcat is used for the server hosting
+
 ###WebStorm is used for Client-side HTML programming
+
 ###The REST application is deployed in AWS-Amazon Web Services
 
 #Screenshots:
