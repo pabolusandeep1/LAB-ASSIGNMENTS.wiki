@@ -48,4 +48,5 @@ Submit the screenshots of the task in wiki page and post the link for it in READ
 
 ![](https://github.com/pabolusandeep1/LAB-ASSIGNMENTS/blob/master/assignment10/documentation/12.JPG)
 
-###AWS application deployment link: http://sample-env-1.zvttqtrmyk.us-west-2.elasticbeanstalk.com
+###AWS application deployment link:
+ http://sample-env-1.zvttqtrmyk.us-west-2.elasticbeanstalk.com
